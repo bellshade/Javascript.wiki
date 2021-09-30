@@ -20,3 +20,36 @@ Untuk membuat aplikasi native, yang bisa di install ke dalam perangkat Android a
 
 Dalam dunia server side, [Node JS](https://nodejs.org/) atau [Deno](https://deno.land/) bisa digunakan untuk membuat sebuah aplikasi yang berjalan di sisi server. Untuk saat ini Node JS masih sering digunakan. Node JS juga dapat digunakan untuk membuat aplikasi desktop dengan bantuan Framework [Electron](https://www.electronjs.org/).
 
+## Kelebihan dan Kekurangannya
+
+Kelebihan:
+
+1. Cepat
+
+Browser akan JavaScript dan mengeksekusinya langsung setelah selesai di download oleh browser. Fitur ini dinamakan [JIT](https://en.wikipedia.org/wiki/Just-in-time_compilation) (Just In Time) yang membuatnya tidak perlu di _compile_.
+
+2. Simpel
+
+Sintaks yang dimilikinya relatif lebih mudah dipelajari dari pada bahasa yang lain, bahasa ini juga terinspirasi dari bahasa Java yang dipermudah.
+
+3. Populer
+
+Bahasa ini digunakan diseluruh penjuru web di planet ini. Sumber belajar dan Project saat ini juga banyak yang terkait dengan JavaScript.
+
+4. Mengurangi Beban Server
+
+Biasanya server merender sebuah halaman html yang utuh untuk ditampilkan ke pengguna. Terkadang proses itu akan membuat beban server menjadi berat, JavaScript bisa menangani masalah ini dengan mengambil data ke server dan mengolah data tersebut untuk ditampilkan.
+
+5. Pembaruan
+
+Hingga saat ini JavaScript mendapatkan pembaruan yang progresif dari [ECMAScript](https://www.ecma-international.org/) (Pedoman yang diikuti oleh JavaScript) karenanya mendapatkan beberapa fitur yang dapat membantu mempermudah pengembang web dalam mengembangkan webnya.
+
+Kekurangannya:
+
+1. Celah Keamanan
+
+Terkadang JavaScript juga bisa membahayakan perangkat seseorang karena celah keamanan yang dieksploitasi oleh oknum tidak bertanggung jawab. Karena alasan ini juga beberapa orang mematikan JavaScript di browsernya.
+
+2. Dukungan Browser
+
+Terkadang beberapa fitur JavaScript tidak bisa langsung digunakan, namun jangan khawatir, karena jikalau fitur dasar yang dimiliki oleh target browser yang umum digunakan. Jika ada beberapa fitur yang tidak ada bisa disesuaikan dengan melakukan pengkondisian atau [_polyfill_](https://developer.mozilla.org/en-US/docs/Glossary/Polyfill).

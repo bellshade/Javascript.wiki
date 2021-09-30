@@ -13,3 +13,12 @@ JavaScript adalah bahasa pemrograman tingkat tinggi dengan cara eksekusinya diba
 Awalnya, JavaScript ini bernama "LiveScript" pertama kali kemunculannya pada 4 Desember 1995, diciptakan oleh Brendan Eich. Versi pertama dari bahasa ini dikembangkan hanya dalam waktu 10 hari. Digunakan pertama kali di browser yang bernama [Netscape Navigator](https://en.wikipedia.org/wiki/Netscape_Navigator).
 
 Pihak Netscape pada awalnya ingin memasukkan bahasa scripting (_scripting language_) ke dalam browser milik mereka. Saat itu mereka punya dua pilihan, berkolaborasi ke Sun Microsystems untuk menanamkan Java, atau menggunakan bahasa yang saat itu dikembangkan oleh Brendan Eich. Akhirnya bahasa yang dikembangkan oleh Brendan Eich yang dipilih karena sintaks yang digunakan mendekati bahasa Java.
+
+## Kegunaan
+
+Di Browser saat ini, JavaScript bisa menangani user interface dengan suatu konsep DOM (Document Object Model). Vanilla JavaScript (JavaScript murni, tanpa tambahan library atau Framework) atau dengan Framework. Framework JS diantaranya adalah [Vue](https://vuejs.org/), [Angular](https://angular.io/), [Svelte](https://svelte.dev/), [React](https://reactjs.org/), dll.
+
+Untuk membuat aplikasi native, yang bisa di install ke dalam perangkat Android atau IOS, bisa menggunakan [React Native](https://reactnative.dev/) ataupun [Vue Native](https://vue-native.io).
+
+Dalam dunia server side, [Node JS](https://nodejs.org/) atau [Deno](https://deno.land/) bisa digunakan untuk membuat sebuah aplikasi server. Untuk saat ini node js masih sering digunakan. Node JS juga dapat digunakan untuk membuat aplikasi desktop dengan bantuan Framework [Electron](https://www.electronjs.org/).
+

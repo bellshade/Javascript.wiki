@@ -1,8 +1,6 @@
 <img width="120" src="https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg" />
 
-<h1 style="text-align: center">
-JavaScript
-</h1>
+# JavaScript
 
 JavaScript adalah bahasa pemrograman tingkat tinggi dengan cara eksekusinya dibaca baris-perbaris (interpreted language). JavaScript saat ini sering digunakan di dalam browser web, tetapi bisa juga digunakan untuk menjalankan aplikasi server side ataupun mengembangkan sebuah aplikasi mobile. Bahasa ini bertanggung jawab atas interaktifnya sebuah website.
 

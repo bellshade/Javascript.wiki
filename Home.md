@@ -79,3 +79,24 @@ Jika kamu adalah seorang frontend developer, Javascript adalah bahasa yang wajib
 ### 5. Kesempatan berkarir yang meroket
 
 Dengan kepopulerannya dan bisa meng-*handle* banyak aplikasi, lapangan pekerjaan untuk programmer Javascript sangat luas, tidak hanya sebagai web developer. Banyak perusahaan atau startup yang membutuhkan programmer Javascript. Bahkan perusahaan besar seperti **Tokopedia** juga menggunakan Javascript. *So,* jika kamu ingin berkarir sebagai programmer, Javascript adalah salah satu bahasa yang wajib kamu pelajari.
+
+
+## Roadmap Jalur Belajar Fundamental JavaScript
+
+Ini adalah daftar materi yang dapat dipelajari, materi semua ini bisa di akses di repositori ini didalam folder [basic](https://github.com/bellshade/Javascript/tree/main/basic). Perlu dicatat materi atau sub materi dapat berubah sewaktu-waktu.
+
+1. Hello world
+2. Variabel dan Tipe Data
+3. Operator
+4. String dan Rekayasa String
+5. Pengkondisian
+6. Operasi Matematika
+7. Perulangan
+8. Fungsi
+9. Array
+10. Manipulasi Array
+11. Kelas
+
+Jadi, tunggu apalagi, ayo mulai belajar Javascript dari sekarang! Di dalam repository ini sudah tersedia dasar-dasar Javascript. Kamu bisa langsung membukanya dan mulai belajar.
+
+Selamat menambah _skill_!

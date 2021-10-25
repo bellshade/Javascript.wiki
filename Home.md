@@ -95,7 +95,10 @@ Ini adalah daftar materi yang dapat dipelajari, materi semua ini bisa di akses d
 8. Fungsi
 9. Array
 10. Manipulasi Array
-11. Kelas
+11. Objek
+12. Manipulasi Objek
+13. Kelas
+14. Strict
 
 Jadi, tunggu apalagi, ayo mulai belajar Javascript dari sekarang! Di dalam repository ini sudah tersedia dasar-dasar Javascript. Kamu bisa langsung membukanya dan mulai belajar.
 
